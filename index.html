@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support & Privacy - InternMatrix</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Outfit:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <style>
+        .policy-layout {
+            display: grid;
+            grid-template-columns: 280px 1fr;
+            min-height: 100vh;
+            background: var(--bg-light);
+        }
+
+        .sidebar {
+            background: var(--white);
+            border-right: 1.5px solid var(--border-color);
+            padding: 48px 32px;
+            position: sticky;
+            top: 0;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .sidebar-link {
+            text-decoration: none;
+            color: var(--text-secondary);
+            font-size: 14px;
+            font-weight: 600;
+            padding: 10px 16px;
+            border-radius: var(--radius-sm);
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .sidebar-link:hover {
+            color: var(--primary-blue);
+            background: var(--secondary-blue);
+        }
+
+        .sidebar-link.active {
+            color: var(--primary-blue);
+            background: var(--secondary-blue);
+            font-weight: 700;
+        }
+
+        .content-area {
+            padding: 80px 120px;
+            max-width: 1000px;
+        }
+
+        .policy-section {
+            margin-bottom: 64px;
+            scroll-margin-top: 100px;
+            /* For smooth scroll alignment */
+        }
+
+        .policy-section h2 {
+            font-size: 32px;
+            font-family: 'Outfit', sans-serif;
+            margin-bottom: 24px;
+            color: var(--text-primary);
+        }
+
+        .policy-section h3 {
+            font-size: 20px;
+            margin: 32px 0 16px;
+            color: var(--primary-blue);
+        }
+
+        .policy-section p {
+            font-size: 16px;
+            color: var(--text-secondary);
+            line-height: 1.8;
+            margin-bottom: 16px;
+        }
+
+        .policy-section ul {
+            margin: 16px 0;
+            padding-left: 20px;
+            color: var(--text-secondary);
+        }
+
+        .policy-section li {
+            margin-bottom: 12px;
+            line-height: 1.6;
+        }
+
+        .last-updated {
+            font-size: 13px;
+            color: var(--text-secondary);
+            margin-bottom: 8px;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        @media (max-width: 1024px) {
+            .content-area {
+                padding: 60px 40px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .policy-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .sidebar {
+                display: none;
+                /* Or a collapsible menu for mobile */
+            }
+
+            .content-area {
+                padding: 40px 24px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <a href="index.html" class="logo">InternMatrix</a>
+        <div class="nav-links">
+            <a href="index.html" class="btn btn-outline" style="font-size: 14px;">Back to Home</a>
+        </div>
+    </nav>
+
+    <div class="policy-layout">
+        <!-- Sticky Sidebar Navigation -->
+        <aside class="sidebar">
+            <h4 style="font-size: 12px; text-transform: uppercase; color: var(--text-secondary); letter-spacing: 0.1em; margin-bottom: 12px;">Legal Center</h4>
+            <a href="#introduction" class="sidebar-link active">Introduction</a>
+            <a href="#terms-of-service" class="sidebar-link">Terms of Service</a>
+            <a href="#privacy-policy" class="sidebar-link">Privacy Policy</a>
+            <a href="#data-usage" class="sidebar-link">Data Collection</a>
+            <a href="#security" class="sidebar-link">Security Measures</a>
+            <a href="#user-rights" class="sidebar-link">Your Rights</a>
+            <a href="#contact" class="sidebar-link">Contact Support</a>
+        </aside>
+
+        <!-- Dynamic Content Area -->
+        <main class="content-area">
+            <header style="margin-bottom: 64px;">
+                <p class="last-updated">Last Updated: October 2026</p>
+                <h1 style="font-size: 48px; font-family: 'Outfit'; margin-bottom: 16px;">Support & Privacy Center</h1>
+                <p style="font-size: 18px; color: var(--text-secondary);">Everything you need to know about how we handle your career data and our commitment to your privacy.</p>
+            </header>
+
+            <section id="introduction" class="policy-section">
+                <h2>Introduction</h2>
+                <p>Welcome to InternMatrix. We are committed to providing a secure and transparent platform for students and recruiters to connect. This document outlines the rules for using our platform and how we protect your information.</p>
+                <p>By using InternMatrix, you agree to the practices described in this document. If you do not agree, please refrain from using our services.</p>
+            </section>
+
+            <section id="terms-of-service" class="policy-section">
+                <h2>Terms of Service</h2>
+                <p>These terms govern your access to and use of the InternMatrix platform, including our website, mobile application, and any other services provided by us.</p>
+                <h3>Account Responsibility</h3>
+                <ul>
+                    <li>You must provide accurate information when creating an account.</li>
+                    <li>You are responsible for maintaining the confidentiality of your login credentials.</li>
+                    <li>We reserve the right to suspend accounts that violate our community standards.</li>
+                </ul>
+            </section>
+
+            <section id="privacy-policy" class="policy-section">
+                <h2>Privacy Policy</h2>
+                <p>Your privacy is our priority. We take extensive measures to ensure your personal data is protected and used only to enhance your recruitment experience.</p>
+                <h3>Information We Collect</h3>
+                <p>To provide our services, we collect information that you provide directly, such as:</p>
+                <ul>
+                    <li>Profile data (Full Name, Email, Phone Number).</li>
+                    <li>Academic details and resumes.</li>
+                    <li>Preferences and interaction history with internship postings.</li>
+                </ul>
+            </section>
+
+            <section id="data-usage" class="policy-section">
+                <h2>Data Collection</h2>
+                <p>We use the data collected to match you with relevant internship opportunities and to provide AI-powered resume analysis.</p>
+                <p>We do not sell your personal data to third parties for marketing purposes. Your profile is shared with recruiters only when you explicitly apply for an internship.</p>
+            </section>
+
+            <section id="security" class="policy-section">
+                <h2>Security Measures</h2>
+                <p>We employ industry-standard encryption and security protocols to protect your data. This includes:</p>
+                <ul>
+                    <li>SSL/TLS encryption for all data transport.</li>
+                    <li>Secure hashing for passwords.</li>
+                    <li>Regular security audits of our backend infrastructure.</li>
+                </ul>
+            </section>
+
+            <section id="user-rights" class="policy-section">
+                <h2>Your Rights</h2>
+                <p>As a user of InternMatrix, you have the following rights regarding your data:</p>
+                <ul>
+                    <li><strong>Right to Access:</strong> You can view your stored profile data at any time.</li>
+                    <li><strong>Right to Rectification:</strong> You can update or correct your information via the Profile page.</li>
+                    <li><strong>Right to Erasure:</strong> You can permanently delete your account and all associated data through our dedicated Deletion Portal.</li>
+                </ul>
+            </section>
+
+            <section id="contact" class="policy-section" style="background: var(--secondary-blue); padding: 40px; border-radius: var(--radius-md);">
+                <h2 style="color: var(--primary-blue);">Still have questions?</h2>
+                <p>If you need clarification on any of our policies, or if you encounter issues with your data, our support team is here to help.</p>
+                <div style="margin-top: 24px;">
+                    <a href="mailto:support@internmatrix.com" class="btn btn-primary">Email Support</a>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="js/terms.js"></script>
+</body>
+
+</html>
